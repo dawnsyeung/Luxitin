@@ -143,3 +143,47 @@ body {
   }
 }
 
+
+@layer components {
+  .luxitin-eyebrow {
+    @apply text-xs font-semibold tracking-[0.22em] uppercase;
+    color: var(--gold);
+  }
+  .luxitin-title {
+    @apply mt-3 text-4xl leading-tight sm:text-5xl lg:text-6xl;
+    font-family: var(--font-serif), Georgia, serif;
+  }
+  .luxitin-heading {
+    @apply mt-2 text-2xl leading-snug sm:text-3xl;
+    font-family: var(--font-serif), Georgia, serif;
+  }
+  .luxitin-intro {
+    @apply mt-3 max-w-prose text-base leading-relaxed;
+    color: var(--muted);
+  }
+  .luxitin-button, .luxitin-outline {
+    @apply inline-flex min-h-11 items-center rounded-xl px-4 py-2 text-sm font-semibold;
+  }
+  .luxitin-button {
+    background: var(--gold);
+    color: var(--obsidian);
+  }
+  .luxitin-button:hover { background: var(--champagne); }
+  .luxitin-outline {
+    border: 1px solid var(--line);
+    color: var(--fg);
+  }
+  .luxitin-outline:hover, .luxitin-card-link:hover { background: rgba(242, 231, 209, 0.08); }
+  .luxitin-card-link {
+    @apply block rounded-xl p-4 text-sm font-medium;
+    border: 1px solid var(--line);
+  }
+  .luxitin-text-link {
+    @apply mt-4 inline-block text-sm font-semibold underline underline-offset-4;
+    color: var(--gold);
+  }
+  a:focus-visible {
+    outline: 2px solid var(--champagne);
+    outline-offset: 4px;
+  }
+}

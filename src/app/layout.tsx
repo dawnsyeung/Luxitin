@@ -18,29 +18,14 @@ const sans = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://luxitin.example"),
-  title: {
-    default: "Luxitin",
-    template: "%s · Luxitin",
-  },
-  description:
-    "Discover Luxitin: high-purity chitin derived from black soldier fly larvae via advanced French biotechnology—luxurious hair care plus biodegradable chitin-based packaging.",
-  keywords: [
-    "Luxury sustainable hair care",
-    "Natural biopolymer hair care",
-    "French biotech beauty",
-    "Chitin hair care",
-    "Chitosan hair care",
-    "Chitin-based packaging",
-    "Biodegradable packaging",
-    "BSFL chitosan",
-    "Insect biotech cosmetics",
-  ],
+  metadataBase: new URL("https://luxitin.com"),
+  title: { default: "Luxitin | Chitin-Based Hair Care Concepts", template: "%s · Luxitin" },
+  description: "Explore Luxitin’s hair care and packaging concepts built around insect-derived chitin.",
   openGraph: {
     title: "Luxitin",
-    description:
-      "Discover Luxitin: high-purity chitin derived from black soldier fly larvae via advanced French biotechnology—luxurious hair care plus biodegradable chitin-based packaging.",
+    description: "Hair care and packaging concepts built around insect-derived chitin.",
     type: "website",
+    siteName: "Luxitin",
   },
   robots: {
     index: true,
@@ -64,7 +49,7 @@ export default function RootLayout({
         </a>
         <div className="mx-auto flex min-h-dvh max-w-[1400px] flex-col px-4 sm:px-6 lg:px-10">
           <SiteHeader />
-          <main id="content" className="flex-1">
+          <main id="content" tabIndex={-1} className="flex-1">
             {children}
           </main>
           <SiteFooter />

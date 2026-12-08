@@ -22,8 +22,8 @@ export function SiteHeader() {
             width={380}
             height={88}
             priority
-            sizes="380px"
-            className="h-[88px] w-auto max-w-[70vw] object-contain"
+            sizes="(max-width: 639px) 64vw, 250px"
+            className="h-12 w-auto max-w-[64vw] object-contain sm:h-14"
           />
         </Link>
         <nav

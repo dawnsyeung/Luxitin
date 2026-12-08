@@ -32,7 +32,7 @@
 
   <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial">
     <text x="80" y="120" font-size="30" font-weight="800" fill="#0f0f10">Chitin-based packaging</text>
-    <text x="80" y="160" font-size="16" fill="#0f0f10" opacity="0.62">Antimicrobial + moisture/oxygen barrier (stylized)</text>
+    <text x="80" y="160" font-size="16" fill="#0f0f10" opacity="0.62">Illustrative packaging concept</text>
   </g>
 
   <!-- Packaging forms -->
@@ -52,8 +52,8 @@
       <rect x="120" y="0" width="340" height="90" rx="40" fill="#bda46a" opacity="0.22" stroke="#0f0f10" stroke-opacity="0.10"/>
       <rect x="80" y="70" width="420" height="330" rx="70" fill="#ffffff" opacity="0.75" stroke="url(#metal)" stroke-width="6"/>
       <rect x="120" y="150" width="340" height="180" rx="40" fill="#0b0b0d" opacity="0.05" stroke="#0f0f10" stroke-opacity="0.08"/>
-      <text x="150" y="205" font-size="14" font-weight="800" fill="#0f0f10" opacity="0.7">BIODEGRADABLE</text>
-      <text x="150" y="232" font-size="12" fill="#0f0f10" opacity="0.55">Barrier + antimicrobial</text>
+      <text x="150" y="205" font-size="14" font-weight="800" fill="#0f0f10" opacity="0.7">CONCEPT</text>
+      <text x="150" y="232" font-size="12" fill="#0f0f10" opacity="0.55">Material in development</text>
     </g>
   </g>
 
@@ -61,8 +61,8 @@
   <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial" fill="#0f0f10">
     <g transform="translate(1060 260)">
       <rect x="0" y="0" width="460" height="560" rx="28" fill="#ffffff" opacity="0.62" stroke="#0f0f10" stroke-opacity="0.10"/>
-      <text x="28" y="52" font-size="16" font-weight="800" opacity="0.82">Protection built in</text>
-      <text x="28" y="86" font-size="13" opacity="0.62">Premium product integrity without plastic</text>
+      <text x="28" y="52" font-size="16" font-weight="800" opacity="0.82">Protection goals</text>
+      <text x="28" y="86" font-size="13" opacity="0.62">The finished container needs testing</text>
 
       <!-- Moisture -->
       <g transform="translate(28 130)">
@@ -70,7 +70,7 @@
         <path d="M34,14 C44,28 52,38 52,48 C52,60 44,68 34,68 C24,68 16,60 16,48 C16,38 24,28 34,14 Z"
               fill="#49b37a" opacity="0.45"/>
         <text x="88" y="30" font-size="14" font-weight="800" opacity="0.78">Moisture barrier</text>
-        <text x="88" y="54" font-size="13" opacity="0.62">Helps reduce water ingress</text>
+        <text x="88" y="54" font-size="13" opacity="0.62">Evaluate water ingress</text>
       </g>
 
       <!-- Oxygen -->
@@ -79,7 +79,7 @@
         <path d="M20,38 C24,26 34,20 44,24 C54,28 58,40 52,50 C46,60 30,62 22,52 C18,47 17,43 20,38 Z"
               fill="#bda46a" opacity="0.45"/>
         <text x="88" y="30" font-size="14" font-weight="800" opacity="0.78">Oxygen barrier</text>
-        <text x="88" y="54" font-size="13" opacity="0.62">Helps protect formula freshness</text>
+        <text x="88" y="54" font-size="13" opacity="0.62">Evaluate oxygen exposure</text>
       </g>
 
       <!-- Antimicrobial -->
@@ -88,8 +88,8 @@
         <path d="M18,44 L50,22" stroke="#0f0f10" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round"/>
         <path d="M46,50 C42,56 34,60 26,58 C20,56 18,50 20,44 C22,38 30,34 38,36 C44,38 48,44 46,50 Z"
               fill="#0f0f10" opacity="0.10"/>
-        <text x="88" y="30" font-size="14" font-weight="800" opacity="0.78">Antimicrobial features</text>
-        <text x="88" y="54" font-size="13" opacity="0.62">Supports cleaner packaging surfaces</text>
+        <text x="88" y="30" font-size="14" font-weight="800" opacity="0.78">Storage compatibility</text>
+        <text x="88" y="54" font-size="13" opacity="0.62">Check formula and package stability</text>
       </g>
 
       <!-- Compost -->
@@ -97,8 +97,8 @@
         <circle cx="34" cy="34" r="34" fill="#49b37a" opacity="0.12" stroke="#49b37a" stroke-opacity="0.25"/>
         <path d="M20,54 C38,40 54,44 66,34 L66,68 L20,68 Z" fill="#6b4a2f" opacity="0.35"/>
         <path d="M34,52 C38,38 50,30 62,32 C56,48 44,56 34,52 Z" fill="#49b37a" opacity="0.45"/>
-        <text x="88" y="30" font-size="14" font-weight="800" opacity="0.78">Compostable end-of-life</text>
-        <text x="88" y="54" font-size="13" opacity="0.62">Breaks down without microplastics</text>
+        <text x="88" y="30" font-size="14" font-weight="800" opacity="0.78">End-of-life testing</text>
+        <text x="88" y="54" font-size="13" opacity="0.62">Verify disposal conditions</text>
       </g>
     </g>
   </g>
